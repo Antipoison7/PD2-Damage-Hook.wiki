@@ -27,7 +27,7 @@ end
 ```
 # PlayerDamage.damage_killzone
 # PlayerDamage.damage_fall
-# PlayerDamage.damage_explosiion
+# PlayerDamage.damage_explosion
 # PlayerDamage.damage_fire
 # PlayerDamage.damage_fire_hit
 # PlayerDamage.damage_simple
