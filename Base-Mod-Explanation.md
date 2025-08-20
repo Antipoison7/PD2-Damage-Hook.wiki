@@ -24,7 +24,13 @@ Despite the file being called `mod.txt`, it actually uses a [JSON](https://www.w
     }
 ]
 ```
-The "hooks" array 
+The "hooks" array declares 2 things per object in the array:
+- The Payday 2 script that you are adding to
+- Your script that will be added to the end of the Payday 2 script
+
+In this example, the [units/beings/player/playerdamage](https://github.com/steam-test1/Payday-2-LuaJIT-Complete/blob/master/lib/units/beings/player/playerdamage.lua) is used as the base, and my script (damage_ping.lua) overrides specific functions in order to trigger both the original function and the custom function.
+
+This overriding allows for it to function similarly to a listener (in a kinda dodgy way) in the context of the game, running my script when you get shot or punched.
 ## lua/damage_ping.lua
 ### Debounce Variables
 ```lua
